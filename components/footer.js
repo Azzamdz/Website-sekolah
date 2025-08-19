@@ -54,7 +54,7 @@ export default function Footer() {
       </div>
 
       {/* Copyright */}
-      <div className="mt-6 text-center md:text-end text-xs text-gray-500">
+      <div className="mt-6 ml-300 text-xs text-gray-500">
         ©2025 SMA NEGERI 2 KEBUMEN | All rights reserved.
       </div>
     </footer>
