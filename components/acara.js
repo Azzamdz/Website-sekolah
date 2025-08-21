@@ -1,4 +1,3 @@
-// src/components/Acara.js
 "use client";
 import Image from "next/image";
 
@@ -6,7 +5,6 @@ export default function Acara() {
   return (
     <section className="bg-gray-100 py-10 px-5 md:px-16">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 items-center">
-        {/* Bagian Teks */}
         <div>
           <h2 className="text-xl font-semibold text-black mb-2">
             SMAN 2 Kebumen menggelar
@@ -32,7 +30,6 @@ export default function Acara() {
           </p>
         </div>
 
-        {/* Bagian Gambar */}
         <div className="w-full">
           <Image
             src="/acara.png"

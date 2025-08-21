@@ -1,11 +1,9 @@
-// src/components/Footer.js
 import Image from "next/image";
 
 export default function Footer() {
   return (
     <footer className="bg-gray-100 text-black py-8 px-6">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-        {/* Kiri - Logo & Alamat */}
         <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left space-y-4 md:space-y-0 md:space-x-4">
           <Image
             src="/logo.svg"
@@ -20,7 +18,6 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Tengah - Menu Navigasi */}
         <div className="text-center space-y-2">
           <a href="#" className="block hover:underline">
             Beranda
@@ -36,7 +33,6 @@ export default function Footer() {
           </a>
         </div>
 
-        {/* Kanan - Social Media */}
         <div className="flex flex-col items-center md:items-end space-y-3">
           <h3 className="font-bold">Follow us!</h3>
           <div className="flex space-x-4">
@@ -53,7 +49,6 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Copyright */}
       <div className="mt-6 ml-300 text-xs text-gray-500">
         ©2025 SMA NEGERI 2 KEBUMEN | All rights reserved.
       </div>

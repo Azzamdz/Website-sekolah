@@ -44,7 +44,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Dropdown Mobile */}
       {menuOpen && (
         <div className="absolute top-16 left-0 w-full bg-white shadow-md md:hidden flex flex-col space-y-4 px-6 py-4">
           <a
